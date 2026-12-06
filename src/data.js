@@ -23,11 +23,13 @@ export const INITIAL_CARD = {
 };
 
 // Cada tipo de carta usa um dos fundos originais do projeto.
+
 export const CARD_LAYOUTS = {
-  monster: '/layouts/layout_monstre.png',
-  curse: '/layouts/layout_malediction.png',
-  item: '/layouts/layout_equipement.png',
-  class: '/layouts/layout_class.png',
-  race: '/layouts/layout_race.png',
-  level: '/layouts/layout_lvlup.png',
+  monster: `${import.meta.env.BASE_URL}layouts/layout_monstre.png`,
+  curse: `${import.meta.env.BASE_URL}layouts/layout_malediction.png`,
+  item: `${import.meta.env.BASE_URL}layouts/layout_equipement.png`,
+  class: `${import.meta.env.BASE_URL}layouts/layout_class.png`,
+  race: `${import.meta.env.BASE_URL}layouts/layout_race.png`,
+  level: `${import.meta.env.BASE_URL}layouts/layout_lvlup.png`,
 };
+
