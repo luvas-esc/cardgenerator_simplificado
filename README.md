@@ -1,32 +1,82 @@
-# Gerador de Cartas Munchkin (versão simplificada)
+# Gerador de Cartas Munchkin
 
-Projeto de estudo em React + JavaScript + Vite. Esta versão trabalha com uma carta por vez, não usa serviços de IA, não exige conta e não possui galeria ou banco de dados.
+Um gerador simples de cartas personalizadas inspirado no jogo de tabuleiro **Munchkin**. Crie suas próprias cartas, personalize textos e ilustrações e exporte o resultado como imagem PNG.
 
-## Requisitos
-- Node.js 18 ou superior
-- npm
+## Acessar o projeto
 
-## Como executar
+**[Abrir Gerador de Cartas](https://luvas-esc.github.io/cardgenerator_simplificado/)**
+
+## Funcionalidades
+
+- Criação de diferentes tipos de cartas:
+  - Monstros
+  - Maldições
+  - Equipamentos
+  - Classes
+  - Raças
+  - Cartas de nível
+- Personalização de títulos e descrições.
+- Inserção de ilustrações próprias.
+- Ajuste do tamanho da ilustração na carta.
+- Pré-visualização das alterações em tempo real.
+- Exportação das cartas em formato PNG.
+
+## Tecnologias utilizadas
+
+- **React** — construção da interface e dos componentes.
+- **JavaScript** — lógica e manipulação dos dados.
+- **CSS** — estilização e composição visual das cartas.
+- **Vite** — ambiente de desenvolvimento e build.
+- **html-to-image** — geração das imagens PNG a partir da pré-visualização.
+
+## Executar localmente
+
+Para executar o projeto em sua máquina, é necessário ter o [Node.js](https://nodejs.org/) instalado.
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/luvas-esc/cardgenerator_simplificado.git
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd cardgenerator_simplificado
+```
+
+Instale as dependências:
 
 ```bash
 npm install
+```
+
+Inicie o servidor de desenvolvimento:
+
+```bash
 npm run dev
 ```
 
-Abra o endereço local informado pelo Vite (normalmente http://localhost:5173).
+O Vite disponibilizará um endereço local para acessar a aplicação pelo navegador, geralmente:
 
-## Como gerar a carta
-1. Escolha o tipo de carta.
-2. Edite os campos.
-3. Selecione uma ilustração no computador (opcional).
-4. Clique em **Exportar carta em PNG**.
+```text
+http://localhost:5173
+```
 
-## Estrutura para estudar
+Para gerar a versão de produção:
 
-- `src/App.jsx`: componente principal e estado da carta (`useState`).
-- `src/components/CardForm.jsx`: campos, eventos e leitura de imagem local (`FileReader`).
-- `src/components/CardPreview.jsx`: pré-visualização e exportação PNG.
-- `src/data.js`: tipos de carta, valores iniciais e associação dos fundos.
-- `src/styles.css`: aparência da aplicação e posicionamento dos elementos da carta.
+```bash
+npm run build
+```
 
-A exportação é feita localmente com `html-to-image`. Os fundos de carta foram preservados a partir dos arquivos originais do projeto.
+## Créditos e inspiração
+
+Este projeto foi desenvolvido a partir da ideia e da proposta do projeto original **[Munchkin Card Generator](https://github.com/chichekebbab/cardgenerator)**, criado por [chichekebbab](https://github.com/chichekebbab).
+
+A versão aqui apresentada é uma adaptação simplificada, com implementação e funcionalidades próprias, desenvolvida com o objetivo de criar uma ferramenta mais direta para a criação e exportação de cartas personalizadas.
+
+Todo o crédito pela inspiração e pelo projeto original pertence ao seu respectivo autor.
+
+## Aviso
+
+Este é um projeto independente, feito por fãs e sem vínculo oficial com os criadores de Munchkin ou com a Steve Jackson Games. Munchkin é uma marca registrada de seus respectivos proprietários.

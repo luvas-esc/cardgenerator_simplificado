@@ -72,25 +72,30 @@ h2 { margin: 0; font-size: 19px; color: #f2e6d4; }
   overflow: hidden;
 }
 
+/* Texto principal da descrição */
 .card-description p {
   width: 100%;
   margin: 0 0 8px;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
   text-align: center;
+
+  color: #c06504;
+  font-weight: bold;
 }
 
+/* Texto da Coisa Ruim */
 .card-description .bad-stuff {
   padding-top: 7px;
   border-top: 1px solid #38271d66;
   text-align: center;
+  color: #751b18;
+  font-weight: bold;
 }
 
-
-.card-description .bad-stuff {
-  padding-top: 7px;
-  border-top: 1px solid #38271d66;
-  text-align: left;
+/* Rótulo "Coisa Ruim:" em preto */
+.card-description .bad-stuff strong {
+  color: #000000;
 }
 
 .card-description .bad-stuff { padding-top: 7px; border-top: 1px solid #38271d66; text-align: left; }
