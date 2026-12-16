@@ -258,28 +258,28 @@ h2 {
 
 /* NÍVEL DOS MONSTROS */
 .monster-stat {
-  left: 9%;
-  top: 8.5%;
+  left: 7%;
+  top: 7.2%;
   font-size: 26px;
 }
 
 .monster-stat.card-stat-right {
-  top: 8.5%;
-  right: 9%;
+  top: 7.2%;
+  right: 7.5%;
   left: auto;
 }
 
 /* BÔNUS DE ITEM E EQUIPAMENTO */
 .bonus-stat {
-  top: 8.5%;
-
-  font-size: 26px;
-  transform: translateY(1px);
+  top: 7%;
+  left: 6%;
+  font-size: 24px;
+  transform: translateY(2px);
 }
 
 .card-stat-right {
   left: auto;
-  right: 11%;
+  right: 8%;
 }
 
 
@@ -426,7 +426,7 @@ h2 {
   z-index: 2;
   left: 10%;
   right: 10%;
-  bottom: 6%;
+  bottom: 10%;
   display: flex;
   justify-content: space-between;
   gap: 10px;
